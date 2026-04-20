@@ -12,7 +12,7 @@
       "name": "VideoAbility",
       "srcEntry": "./ets/pages/VideoPage.ets",
       "description": "$string:EntryAbility_desc",
-      "icon": "$media:icon",
+      "icon": "$media:app_icon",
       "label": "$string:EntryAbility_label",
       "exported": false
     }],

@@ -1,0 +1,11 @@
+{
+  "module": {
+    "name": "lib_flex_layout",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ]
+  }
+}
