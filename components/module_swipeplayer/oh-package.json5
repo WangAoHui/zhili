@@ -1,0 +1,10 @@
+{
+  "name": "module_swipeplayer",
+  "version": "1.0.0",
+  "description": "视频滑动播放组件",
+  "main": "index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "modelVersion": "6.0.2",
+  "dependencies": {}
+}

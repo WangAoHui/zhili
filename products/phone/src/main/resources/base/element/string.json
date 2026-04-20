@@ -1,0 +1,12 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "Phone entry module" },
+    { "name": "EntryAbility_desc", "value": "Main entry ability" },
+    { "name": "EntryAbility_label", "value": "智慧新闻" },
+    { "name": "app_name", "value": "智慧新闻" },
+    { "name": "tab_home", "value": "首页" },
+    { "name": "tab_video", "value": "视频" },
+    { "name": "tab_interaction", "value": "互动" },
+    { "name": "tab_mine", "value": "我的" }
+  ]
+}

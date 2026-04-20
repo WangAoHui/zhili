@@ -1,0 +1,46 @@
+/**
+ * Common style constants
+ */
+export const Styles = {
+  // Colors
+  PRIMARY_COLOR: '#FF0000',
+  SECONDARY_COLOR: '#FF6666',
+  BACKGROUND_COLOR: '#F5F5F5',
+  CARD_BACKGROUND: '#FFFFFF',
+  TEXT_PRIMARY: '#333333',
+  TEXT_SECONDARY: '#666666',
+  TEXT_TERTIARY: '#999999',
+  BORDER_COLOR: '#E0E0E0',
+  DIVIDER_COLOR: '#EEEEEE',
+  SUCCESS_COLOR: '#4CAF50',
+  WARNING_COLOR: '#FF9800',
+  ERROR_COLOR: '#F44336',
+
+  // Spacing
+  SPACING_XS: 4,
+  SPACING_S: 8,
+  SPACING_M: 12,
+  SPACING_L: 16,
+  SPACING_XL: 24,
+  SPACING_XXL: 32,
+
+  // Font sizes
+  FONT_SIZE_XS: 10,
+  FONT_SIZE_S: 12,
+  FONT_SIZE_M: 14,
+  FONT_SIZE_L: 16,
+  FONT_SIZE_XL: 18,
+  FONT_SIZE_XXL: 24,
+
+  // Border radius
+  RADIUS_S: 4,
+  RADIUS_M: 8,
+  RADIUS_L: 12,
+  RADIUS_XL: 16,
+  RADIUS_CIRCLE: 999,
+
+  // Line heights
+  LINE_HEIGHT_S: 18,
+  LINE_HEIGHT_M: 22,
+  LINE_HEIGHT_L: 28
+} as const;

@@ -1,0 +1,7 @@
+{
+  "name": "lib_common",
+  "version": "1.0.0",
+  "modelVersion": "6.0.2",
+  "description": "Base common module for zhili news app",
+  "dependencies": {}
+}

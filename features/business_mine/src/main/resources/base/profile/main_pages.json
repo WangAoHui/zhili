@@ -1,0 +1,16 @@
+{
+  "src": [
+    "pages/MinePage",
+    "pages/CommentPage",
+    "pages/HistoryPage",
+    "pages/LikePage",
+    "pages/MarkPage",
+    "pages/MessagePage",
+    "pages/MessageCommentReplyPage",
+    "pages/MessageFansPage",
+    "pages/MessageIMChatPage",
+    "pages/MessageIMListPage",
+    "pages/MessageSingleCommentList",
+    "pages/MessageSystemPage"
+  ]
+}

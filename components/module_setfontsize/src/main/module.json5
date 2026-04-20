@@ -1,0 +1,12 @@
+{
+  "module": {
+    "name": "module_setfontsize",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "description": "字体大小调节组件"
+  }
+}

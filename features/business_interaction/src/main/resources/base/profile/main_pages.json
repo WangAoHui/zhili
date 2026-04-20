@@ -1,0 +1,6 @@
+{
+  "src": [
+    "pages/InteractionPage",
+    "pages/PublishPostPage"
+  ]
+}

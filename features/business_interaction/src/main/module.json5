@@ -1,0 +1,21 @@
+{
+  "module": {
+    "name": "business_interaction",
+    "type": "feature",
+    "description": "$string:module_desc",
+    "mainElement": "InteractionAbility",
+    "deviceTypes": ["phone", "tablet"],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "abilities": [{
+      "name": "InteractionAbility",
+      "srcEntry": "./ets/pages/InteractionPage.ets",
+      "description": "$string:EntryAbility_desc",
+      "icon": "$media:icon",
+      "label": "$string:EntryAbility_label",
+      "exported": false
+    }],
+    "requestPermissions": [{ "name": "ohos.permission.INTERNET" }]
+  }
+}

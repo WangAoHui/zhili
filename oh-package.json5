@@ -1,0 +1,11 @@
+{
+  "license": "",
+  "modelVersion": "6.0.2",
+  "devDependencies": {
+    "@ohos/hvigor-ohos-plugin": "6.0.2",
+    "@ohos/hvigor": "6.0.2"
+  },
+  "name": "zhili",
+  "version": "1.0.0",
+  "dependencies": {}
+}

@@ -1,0 +1,12 @@
+{
+  "module": {
+    "name": "module_feedback",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "description": "意见反馈组件"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "zhili news app entry module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Main entry ability for zhili news app"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "zhili"
+    }
+  ]
+}

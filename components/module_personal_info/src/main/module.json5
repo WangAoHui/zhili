@@ -1,0 +1,12 @@
+{
+  "module": {
+    "name": "module_personal_info",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "description": "个人信息组件"
+  }
+}

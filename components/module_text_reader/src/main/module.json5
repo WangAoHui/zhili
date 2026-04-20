@@ -1,0 +1,12 @@
+{
+  "module": {
+    "name": "module_text_reader",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "description": "朗读组件"
+  }
+}

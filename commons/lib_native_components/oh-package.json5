@@ -1,0 +1,7 @@
+{
+  "name": "lib_native_components",
+  "version": "1.0.0",
+  "modelVersion": "6.0.2",
+  "description": "Native components for dynamic layout in zhili news app",
+  "dependencies": {}
+}

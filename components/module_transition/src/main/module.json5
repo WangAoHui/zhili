@@ -1,0 +1,12 @@
+{
+  "module": {
+    "name": "module_transition",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "description": "一镜到底组件"
+  }
+}

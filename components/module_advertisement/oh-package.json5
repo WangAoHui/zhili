@@ -1,0 +1,10 @@
+{
+  "name": "module_advertisement",
+  "version": "1.0.0",
+  "description": "广告卡片组件",
+  "main": "index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "modelVersion": "6.0.2",
+  "dependencies": {}
+}

@@ -1,0 +1,12 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "Home module" },
+    { "name": "EntryAbility_desc", "value": "Home ability" },
+    { "name": "EntryAbility_label", "value": "Home" },
+    { "name": "home_title", "value": "Home" },
+    { "name": "news_title", "value": "News" },
+    { "name": "publish_title", "value": "Publish" },
+    { "name": "search_title", "value": "Search" },
+    { "name": "video_preview_title", "value": "Video Preview" }
+  ]
+}

@@ -1,0 +1,29 @@
+# HarmonyOS build outputs
+.git
+.ohpm
+oh_modules
+node_modules
+.hvigor/
+build/
+local.properties
+.gradle/
+.idea/
+*.iml
+*.class
+*.jar
+*.apk
+*.hap
+*.har
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log

@@ -1,0 +1,8 @@
+{
+  "src": [
+    "pages/VideoPage",
+    "pages/VideoDetailPage",
+    "pages/LivestreamDetailPage",
+    "pages/CommentViewPage"
+  ]
+}

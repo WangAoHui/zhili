@@ -1,0 +1,12 @@
+{
+  "module": {
+    "name": "module_articlepost",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "description": "富文本发帖组件"
+  }
+}

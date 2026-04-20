@@ -1,0 +1,12 @@
+{
+  "module": {
+    "name": "module_advertisement",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "description": "广告卡片组件"
+  }
+}

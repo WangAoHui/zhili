@@ -1,0 +1,12 @@
+{
+  "module": {
+    "name": "module_app_setting",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "description": "应用内设置组件"
+  }
+}

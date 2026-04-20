@@ -1,0 +1,12 @@
+{
+  "module": {
+    "name": "module_channeledit",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "description": "频道编辑组件"
+  }
+}

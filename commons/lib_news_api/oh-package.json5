@@ -1,0 +1,7 @@
+{
+  "name": "lib_news_api",
+  "version": "1.0.0",
+  "modelVersion": "6.0.2",
+  "description": "News API service module for zhili news app",
+  "dependencies": {}
+}

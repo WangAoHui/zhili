@@ -1,0 +1,7 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "Setting module" },
+    { "name": "EntryAbility_desc", "value": "Setting ability" },
+    { "name": "EntryAbility_label", "value": "Settings" }
+  ]
+}

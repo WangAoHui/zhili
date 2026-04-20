@@ -1,0 +1,12 @@
+{
+  "module": {
+    "name": "module_digital_newspaper",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "description": "数字报纸组件"
+  }
+}

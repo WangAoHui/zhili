@@ -1,0 +1,12 @@
+{
+  "module": {
+    "name": "module_highlight",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "description": "高亮组件"
+  }
+}

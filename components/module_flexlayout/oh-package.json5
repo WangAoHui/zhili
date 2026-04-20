@@ -1,0 +1,10 @@
+{
+  "name": "module_flexlayout",
+  "version": "1.0.0",
+  "description": "动态布局渲染组件",
+  "main": "index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "modelVersion": "6.0.2",
+  "dependencies": {}
+}

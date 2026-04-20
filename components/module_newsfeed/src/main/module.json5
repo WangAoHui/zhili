@@ -1,0 +1,12 @@
+{
+  "module": {
+    "name": "module_newsfeed",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "description": "动态卡片组件"
+  }
+}

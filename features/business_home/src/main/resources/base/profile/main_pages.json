@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/HomePage",
+    "pages/ENewsPage",
+    "pages/NewsPost",
+    "pages/NewsPublishSelect",
+    "pages/NewsSearch",
+    "pages/VideoPreview"
+  ]
+}

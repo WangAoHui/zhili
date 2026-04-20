@@ -1,0 +1,12 @@
+{
+  "module": {
+    "name": "module_swipeplayer",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "description": "视频滑动播放组件"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "module": {
+    "name": "module_membership",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "description": "会员组件"
+  }
+}

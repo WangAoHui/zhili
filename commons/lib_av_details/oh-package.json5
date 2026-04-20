@@ -1,0 +1,7 @@
+{
+  "name": "lib_av_details",
+  "version": "1.0.0",
+  "modelVersion": "6.0.2",
+  "description": "Audio/Video details module for zhili news app",
+  "dependencies": {}
+}

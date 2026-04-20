@@ -1,0 +1,12 @@
+{
+  "module": {
+    "name": "module_audioplayer",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "description": "音频播放组件"
+  }
+}
